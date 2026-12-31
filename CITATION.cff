@@ -1,12 +1,14 @@
 cff-version: 1.2.0
 message: "If you use these editions, please cite them as below."
 type: dataset
-title: "Latvian music: songs with Latvian words, transcribed from old prints"
+title: "Latvian music: songs transcribed from old prints"
 abstract: >-
-  Editions of printed music with Latvian words, transcribed note by note and word by
+  Editions of printed music with Latvian songs, transcribed note by note and word by
   word from scans of the prints and checked against them: the music as LilyPond
-  sources, the words in the old orthography as printed. First: Ādams Ore, Lettische
-  Volkslieder / Latweeschu tautas dseesmas, for voice and piano (Riga [1890]).
+  sources, the words in the old orthography as printed. Ādams Ore, Lettische
+  Volkslieder / Latweeschu tautas dseesmas, for voice and piano (Riga [1890]);
+  Adolf Linde (ed.), Lõbus Lõuke, for four-part male choir, Latvian folk tunes with
+  Estonian words (Tartu 1881).
 authors:
   - name: "just-a-book-archivist"
 repository-code: "https://github.com/just-a-book-archivist/latvian-music"
@@ -18,3 +20,6 @@ keywords:
   - LilyPond
   - old orthography
   - Ādams Ore
+  - Adolf Linde
+  - male choir
+  - Estonian
